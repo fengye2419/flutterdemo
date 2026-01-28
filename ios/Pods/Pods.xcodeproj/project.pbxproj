@@ -19,13 +19,88 @@
 /* End PBXAggregateTarget section */
 
 /* Begin PBXBuildFile section */
-		529C7ECC03FB8277CEE7B7978E62988D /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
-		734759B1953B1D497858F84C85342DC8 /* Pods-Runner-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = BD208963048C672BF799BC63930C188D /* Pods-Runner-dummy.m */; };
-		7EC578FA44FF67A6C0885F2DDD7875DF /* Pods-Runner-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = AEC8D99A530ACD061C08061D8F72CA7B /* Pods-Runner-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		03868254FA6D6A0265148863146BA67D /* SqfliteCursor.m in Sources */ = {isa = PBXBuildFile; fileRef = 5AAA0B9B3BEFB0FD547219DE8B5C312E /* SqfliteCursor.m */; };
+		0A251261213B437C13AF1F99F85E1E38 /* SqfliteDatabase.h in Headers */ = {isa = PBXBuildFile; fileRef = D0650FB703A6EEC04F54D252A29639F4 /* SqfliteDatabase.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		0F45C3755186F1D8F4E0945FB07931DD /* SqflitePlugin.h in Headers */ = {isa = PBXBuildFile; fileRef = D79080A6B6A596AF5390BA0CAF2D2BF2 /* SqflitePlugin.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		24F8489B7B8A6AE7872B4A3469A546C3 /* SharedPreferencesPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C7D10BB4F772103E1E797319B669700 /* SharedPreferencesPlugin.swift */; };
+		2949786ABD4CC29CF6B6CB89EA033FB7 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 1FF8980D47871B966355B4DB5EE9804B /* PrivacyInfo.xcprivacy */; };
+		338767F71B0307EF3F31F230E1E35658 /* sqflite_darwin-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 0BE0D3B4227541196A2FD7F803FDAA99 /* sqflite_darwin-dummy.m */; };
+		48ABC9CC212358D168731AEE56729598 /* shared_preferences_foundation-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 769C21DF30D60BB6286095BD06169E9B /* shared_preferences_foundation-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		4AC8A02C8C540AAEDDE98D424D4F7AD4 /* SqflitePluginPublic.h in Headers */ = {isa = PBXBuildFile; fileRef = 9DECF3B5C8BE7740ED9791AF5126F2F3 /* SqflitePluginPublic.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		4E1135B5C6369947D66F1F7B0549802E /* messages.g.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82A6830585F6872C3BAB0F267EA953A9 /* messages.g.swift */; };
+		526C92AB71047D3508EDEECF1B48F9DB /* SqfliteOperation.h in Headers */ = {isa = PBXBuildFile; fileRef = 5B62426B1A3CA0F1ED87FC674B870BDA /* SqfliteOperation.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		539574E9A2A2D5A3BA9722837F512DC4 /* SqfliteImportPublic.h in Headers */ = {isa = PBXBuildFile; fileRef = 04B360DE73137E281026B192276F8FF5 /* SqfliteImportPublic.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		5DAB87811FA33BBC2EEB36EF3433E977 /* SqfliteImport.h in Headers */ = {isa = PBXBuildFile; fileRef = 0DC6CDE0CDD5791A9F528A266692376D /* SqfliteImport.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		6F5B61671296CD252609B91A6169193E /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 8993B7138CD5F46DE15473F29B8E5142 /* PrivacyInfo.xcprivacy */; };
+		739EC88543AF71382B6123475F705765 /* SqfliteDarwinDatabaseAdditions.h in Headers */ = {isa = PBXBuildFile; fileRef = 3DB1447E097CA2B0D5E9A56D54F97B9C /* SqfliteDarwinDatabaseAdditions.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		77A13898D9E64E713D37FCB5B78DE0A5 /* Pods-Runner-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 96BF45FBE2BC9AD7B2D7E56D01B5EE46 /* Pods-Runner-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		818D6CD78F309DC8DE7AD3E7CF891A07 /* SqfliteDarwinResultSet.m in Sources */ = {isa = PBXBuildFile; fileRef = 1D26F61B82EE7901502872DC606749D0 /* SqfliteDarwinResultSet.m */; };
+		83D1C60351635FF8CFDA5442CF747593 /* SqfliteDarwinDatabaseQueue.h in Headers */ = {isa = PBXBuildFile; fileRef = 31A488AD80AB99DCF87DEF41888EC1ED /* SqfliteDarwinDatabaseQueue.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		8742837ABC25A1D534108CDCCC41E7CF /* SqfliteDarwinResultSet.h in Headers */ = {isa = PBXBuildFile; fileRef = A1310A9339D12FA10D57F8CD02088265 /* SqfliteDarwinResultSet.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		877D65E327D7A1E3FEACFA02F13F59F0 /* Pods-Runner-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 7B3C932BD54DBB963102A89E0F9E3948 /* Pods-Runner-dummy.m */; };
+		97974575D1A3771F93850BB0E11068D6 /* SqfliteDarwinDB.h in Headers */ = {isa = PBXBuildFile; fileRef = 7831CB43E88C71B6FFC7298B10640DEC /* SqfliteDarwinDB.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		989AFF523F6FE8B69BF75149D9A0ADEA /* SqfliteDarwinDatabaseAdditions.m in Sources */ = {isa = PBXBuildFile; fileRef = 85220A83B2413CD493E3FE4E91F232AE /* SqfliteDarwinDatabaseAdditions.m */; };
+		9ED4DF313C9DDB6D37033AF61733E760 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		A7816A50A4A9E2CB196E286B95C61749 /* SqfliteDarwinDatabaseQueue.m in Sources */ = {isa = PBXBuildFile; fileRef = 11C0988CE845827BF3EEE86B72652376 /* SqfliteDarwinDatabaseQueue.m */; };
+		ACE7B20078E39F68A2ECE8ACE380FA1F /* SqfliteDarwinDatabase.m in Sources */ = {isa = PBXBuildFile; fileRef = 632EA7A3A93BAB5843FCCCA8A8E54B6C /* SqfliteDarwinDatabase.m */; };
+		AE62971A2710AD52532920E62AA792F8 /* SqfliteDarwinImport.h in Headers */ = {isa = PBXBuildFile; fileRef = 4C6F2B091FB5ED139F5026641501E801 /* SqfliteDarwinImport.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		B7C67D475D63B3D6501863172F8AD35F /* shared_preferences_foundation-shared_preferences_foundation_privacy in Resources */ = {isa = PBXBuildFile; fileRef = 0652FCE3FC19056983AABE058B3CC45B /* shared_preferences_foundation-shared_preferences_foundation_privacy */; };
+		BA582B8FC100119E53525F87B43AD8DC /* sqflite_darwin-sqflite_darwin_privacy in Resources */ = {isa = PBXBuildFile; fileRef = 071549DBDD4BFC0BD7D2715539015DC2 /* sqflite_darwin-sqflite_darwin_privacy */; };
+		BD200458BB8240FFC506B0F8EA215A47 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		C52D1E96D89C61BADB0E8007883C9F0B /* SqfliteOperation.m in Sources */ = {isa = PBXBuildFile; fileRef = 6DC3EFBBB243E38680E6D5BD3B42D8C5 /* SqfliteOperation.m */; };
+		C9FD035D7F22753216304ABAE6918F44 /* SqflitePlugin.m in Sources */ = {isa = PBXBuildFile; fileRef = 1F9C9535CDA25D379344EC8E6AF1C45A /* SqflitePlugin.m */; };
+		CCF39370AA2AABB32D09954B0E54FF87 /* SqfliteDarwinDatabase.h in Headers */ = {isa = PBXBuildFile; fileRef = DB180E772DC37817E927EEBFC9257EA1 /* SqfliteDarwinDatabase.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		D2A52C6979E7137696C04242485D21EC /* shared_preferences_foundation-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = A6EBB6828603F96E395782DE2EBFD610 /* shared_preferences_foundation-dummy.m */; };
+		D3426EBD579382FAABDA389CB6E501BA /* SqfliteCursor.h in Headers */ = {isa = PBXBuildFile; fileRef = 0FE1690C681176A3B231B27259681087 /* SqfliteCursor.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		D48210CEBF1E59F5F8734D54807E1AC4 /* sqflite_darwin-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 75A7CCAB4BA504B340FD520AF63016EE /* sqflite_darwin-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		E6A373D39AC84BD01079719FC2B3D3FD /* SqfliteDatabase.m in Sources */ = {isa = PBXBuildFile; fileRef = BBDB328E237E176A342E16B4FC071E58 /* SqfliteDatabase.m */; };
+		E6B934071CC8AAC4C2F13418E980DC83 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		B21294FB36C03BA6CA2D8829E93F8AD8 /* PBXContainerItemProxy */ = {
+		05118FE176F1EB1D33EC7671234FAD03 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AB5EE685B22D01885ADD930538E8DD3C;
+			remoteInfo = shared_preferences_foundation;
+		};
+		2C1977B8A1E6320FC1712618A6575D08 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9F5CAB8B25787EBAAFCC237AEDC74E2D;
+			remoteInfo = "sqflite_darwin-sqflite_darwin_privacy";
+		};
+		4867F13E20386572BCBBA248F7E02CCF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B6AF8B7CEAF6321719ABBC7E770624DA;
+			remoteInfo = "shared_preferences_foundation-shared_preferences_foundation_privacy";
+		};
+		693F0389767715A582C4BF9E951BD6CF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1EFDDC32A34D56D411E640A81DCD9E73;
+			remoteInfo = Flutter;
+		};
+		7B80884AE84F040420018D338C40A2B6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6178324C15B5DCE31C127429F0C8EE8F;
+			remoteInfo = sqflite_darwin;
+		};
+		A7AE5017947CDDAF36A75455135FB232 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1EFDDC32A34D56D411E640A81DCD9E73;
+			remoteInfo = Flutter;
+		};
+		E27176086BF4DA6E7FC7A72B2BD5AECC /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
@@ -35,112 +110,719 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		0003B47382E80FC6AD098709258C8474 /* Pods-Runner-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-Runner-acknowledgements.markdown"; sourceTree = "<group>"; };
+		00DB80185823E440822FE0A0F6E12625 /* ResourceBundle-shared_preferences_foundation_privacy-shared_preferences_foundation-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "ResourceBundle-shared_preferences_foundation_privacy-shared_preferences_foundation-Info.plist"; sourceTree = "<group>"; };
+		04B360DE73137E281026B192276F8FF5 /* SqfliteImportPublic.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SqfliteImportPublic.h; path = "../../../../../../../../../../../../../.pub-cache/hosted/pub.dev/sqflite_darwin-2.4.2/darwin/sqflite_darwin/Sources/sqflite_darwin/include/sqflite_darwin/SqfliteImportPublic.h"; sourceTree = "<group>"; };
+		05D423FDB16FE998A260BBC9EDA76CFB /* sqflite_darwin-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "sqflite_darwin-Info.plist"; sourceTree = "<group>"; };
+		0652FCE3FC19056983AABE058B3CC45B /* shared_preferences_foundation-shared_preferences_foundation_privacy */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = "shared_preferences_foundation-shared_preferences_foundation_privacy"; path = shared_preferences_foundation_privacy.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		071549DBDD4BFC0BD7D2715539015DC2 /* sqflite_darwin-sqflite_darwin_privacy */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = "sqflite_darwin-sqflite_darwin_privacy"; path = sqflite_darwin_privacy.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		085F192525F806314E229F3569EB115A /* sqflite_darwin-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "sqflite_darwin-prefix.pch"; sourceTree = "<group>"; };
+		0BE0D3B4227541196A2FD7F803FDAA99 /* sqflite_darwin-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "sqflite_darwin-dummy.m"; sourceTree = "<group>"; };
+		0DC6CDE0CDD5791A9F528A266692376D /* SqfliteImport.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SqfliteImport.h; path = "../../../../../../../../../../../.pub-cache/hosted/pub.dev/sqflite_darwin-2.4.2/darwin/sqflite_darwin/Sources/sqflite_darwin/SqfliteImport.h"; sourceTree = "<group>"; };
+		0FE1690C681176A3B231B27259681087 /* SqfliteCursor.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SqfliteCursor.h; path = "../../../../../../../../../../../.pub-cache/hosted/pub.dev/sqflite_darwin-2.4.2/darwin/sqflite_darwin/Sources/sqflite_darwin/SqfliteCursor.h"; sourceTree = "<group>"; };
+		11C0988CE845827BF3EEE86B72652376 /* SqfliteDarwinDatabaseQueue.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SqfliteDarwinDatabaseQueue.m; path = "../../../../../../../../../../../.pub-cache/hosted/pub.dev/sqflite_darwin-2.4.2/darwin/sqflite_darwin/Sources/sqflite_darwin/SqfliteDarwinDatabaseQueue.m"; sourceTree = "<group>"; };
+		1D26F61B82EE7901502872DC606749D0 /* SqfliteDarwinResultSet.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SqfliteDarwinResultSet.m; path = "../../../../../../../../../../../.pub-cache/hosted/pub.dev/sqflite_darwin-2.4.2/darwin/sqflite_darwin/Sources/sqflite_darwin/SqfliteDarwinResultSet.m"; sourceTree = "<group>"; };
+		1F9C9535CDA25D379344EC8E6AF1C45A /* SqflitePlugin.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SqflitePlugin.m; path = "../../../../../../../../../../../.pub-cache/hosted/pub.dev/sqflite_darwin-2.4.2/darwin/sqflite_darwin/Sources/sqflite_darwin/SqflitePlugin.m"; sourceTree = "<group>"; };
+		1FF8980D47871B966355B4DB5EE9804B /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; name = PrivacyInfo.xcprivacy; path = "../../../../../../../../../../../../.pub-cache/hosted/pub.dev/shared_preferences_foundation-2.5.6/darwin/shared_preferences_foundation/Sources/shared_preferences_foundation/Resources/PrivacyInfo.xcprivacy"; sourceTree = "<group>"; };
+		2C7D10BB4F772103E1E797319B669700 /* SharedPreferencesPlugin.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SharedPreferencesPlugin.swift; path = "../../../../../../../../../../../.pub-cache/hosted/pub.dev/shared_preferences_foundation-2.5.6/darwin/shared_preferences_foundation/Sources/shared_preferences_foundation/SharedPreferencesPlugin.swift"; sourceTree = "<group>"; };
+		30D53F9A8320052A227F5A49969E998E /* Flutter.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Flutter.release.xcconfig; sourceTree = "<group>"; };
+		315E532A68FCA91626A2ACF47CBF3808 /* shared_preferences_foundation-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "shared_preferences_foundation-Info.plist"; sourceTree = "<group>"; };
+		317C26B9A7CEDD34ADE8F37FAAB7AC20 /* Pods-Runner-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-Runner-frameworks.sh"; sourceTree = "<group>"; };
+		31A488AD80AB99DCF87DEF41888EC1ED /* SqfliteDarwinDatabaseQueue.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SqfliteDarwinDatabaseQueue.h; path = "../../../../../../../../../../../.pub-cache/hosted/pub.dev/sqflite_darwin-2.4.2/darwin/sqflite_darwin/Sources/sqflite_darwin/SqfliteDarwinDatabaseQueue.h"; sourceTree = "<group>"; };
+		3765A78EFBF74C789F34434A8E359029 /* sqflite_darwin.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = sqflite_darwin.release.xcconfig; sourceTree = "<group>"; };
 		384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
-		44D5D9B709D3BCE4EFC8746FC2ECFD23 /* Pods-Runner-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-Runner-acknowledgements.plist"; sourceTree = "<group>"; };
-		501F19D297B47561CA84FCAB006DCE94 /* Flutter.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Flutter.release.xcconfig; sourceTree = "<group>"; };
+		3DB1447E097CA2B0D5E9A56D54F97B9C /* SqfliteDarwinDatabaseAdditions.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SqfliteDarwinDatabaseAdditions.h; path = "../../../../../../../../../../../.pub-cache/hosted/pub.dev/sqflite_darwin-2.4.2/darwin/sqflite_darwin/Sources/sqflite_darwin/SqfliteDarwinDatabaseAdditions.h"; sourceTree = "<group>"; };
+		3EA9FF962D03F7C3C4F80224FAECE4C9 /* shared_preferences_foundation.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = shared_preferences_foundation.debug.xcconfig; sourceTree = "<group>"; };
+		4070900E5A4B30D1B4B7747210BE0AE3 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; name = README.md; path = "../../../../../../../../.pub-cache/hosted/pub.dev/sqflite_darwin-2.4.2/darwin/README.md"; sourceTree = "<group>"; };
+		43B100BBB462F1A47CC64EC98BD56B24 /* Flutter.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Flutter.debug.xcconfig; sourceTree = "<group>"; };
+		4C6F2B091FB5ED139F5026641501E801 /* SqfliteDarwinImport.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SqfliteDarwinImport.h; path = "../../../../../../../../../../../.pub-cache/hosted/pub.dev/sqflite_darwin-2.4.2/darwin/sqflite_darwin/Sources/sqflite_darwin/SqfliteDarwinImport.h"; sourceTree = "<group>"; };
+		4FE20B1CF8B318A8D9591ED1587D7592 /* sqflite_darwin */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = sqflite_darwin; path = sqflite_darwin.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		51825CD8F0558EFA53D9510F0E5BFA16 /* Pods-Runner-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-Runner-Info.plist"; sourceTree = "<group>"; };
+		5447FA6B8C250FADB8AE3AF5C7F55C29 /* Flutter.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = Flutter.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		56571E9A53694BDCCA1AA31DA41875FF /* shared_preferences_foundation.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = shared_preferences_foundation.release.xcconfig; sourceTree = "<group>"; };
+		5AAA0B9B3BEFB0FD547219DE8B5C312E /* SqfliteCursor.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SqfliteCursor.m; path = "../../../../../../../../../../../.pub-cache/hosted/pub.dev/sqflite_darwin-2.4.2/darwin/sqflite_darwin/Sources/sqflite_darwin/SqfliteCursor.m"; sourceTree = "<group>"; };
+		5B62426B1A3CA0F1ED87FC674B870BDA /* SqfliteOperation.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SqfliteOperation.h; path = "../../../../../../../../../../../.pub-cache/hosted/pub.dev/sqflite_darwin-2.4.2/darwin/sqflite_darwin/Sources/sqflite_darwin/SqfliteOperation.h"; sourceTree = "<group>"; };
+		632EA7A3A93BAB5843FCCCA8A8E54B6C /* SqfliteDarwinDatabase.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SqfliteDarwinDatabase.m; path = "../../../../../../../../../../../.pub-cache/hosted/pub.dev/sqflite_darwin-2.4.2/darwin/sqflite_darwin/Sources/sqflite_darwin/SqfliteDarwinDatabase.m"; sourceTree = "<group>"; };
 		669E8F25E1897672BDB80B7EB784DA24 /* Pods-Runner */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-Runner"; path = Pods_Runner.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		86B50C99805953986BB6860117E08399 /* Pods-Runner.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-Runner.debug.xcconfig"; sourceTree = "<group>"; };
-		9A660B785C0E214CCC3E5116CE736647 /* Flutter.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = Flutter.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		6DC3EFBBB243E38680E6D5BD3B42D8C5 /* SqfliteOperation.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SqfliteOperation.m; path = "../../../../../../../../../../../.pub-cache/hosted/pub.dev/sqflite_darwin-2.4.2/darwin/sqflite_darwin/Sources/sqflite_darwin/SqfliteOperation.m"; sourceTree = "<group>"; };
+		75A7CCAB4BA504B340FD520AF63016EE /* sqflite_darwin-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "sqflite_darwin-umbrella.h"; sourceTree = "<group>"; };
+		769713757577BF4AC6CBFCB368C10CB8 /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; name = LICENSE; path = "../../../../../../../../.pub-cache/hosted/pub.dev/sqflite_darwin-2.4.2/LICENSE"; sourceTree = "<group>"; };
+		769C21DF30D60BB6286095BD06169E9B /* shared_preferences_foundation-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "shared_preferences_foundation-umbrella.h"; sourceTree = "<group>"; };
+		7831CB43E88C71B6FFC7298B10640DEC /* SqfliteDarwinDB.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SqfliteDarwinDB.h; path = "../../../../../../../../../../../.pub-cache/hosted/pub.dev/sqflite_darwin-2.4.2/darwin/sqflite_darwin/Sources/sqflite_darwin/SqfliteDarwinDB.h"; sourceTree = "<group>"; };
+		7B3C932BD54DBB963102A89E0F9E3948 /* Pods-Runner-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-Runner-dummy.m"; sourceTree = "<group>"; };
+		82A6830585F6872C3BAB0F267EA953A9 /* messages.g.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = messages.g.swift; path = "../../../../../../../../../../../.pub-cache/hosted/pub.dev/shared_preferences_foundation-2.5.6/darwin/shared_preferences_foundation/Sources/shared_preferences_foundation/messages.g.swift"; sourceTree = "<group>"; };
+		83091233B0D19CDD1DF88942FD8A5588 /* shared_preferences_foundation.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = shared_preferences_foundation.podspec; path = "../../../../../../../../.pub-cache/hosted/pub.dev/shared_preferences_foundation-2.5.6/darwin/shared_preferences_foundation.podspec"; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		85220A83B2413CD493E3FE4E91F232AE /* SqfliteDarwinDatabaseAdditions.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SqfliteDarwinDatabaseAdditions.m; path = "../../../../../../../../../../../.pub-cache/hosted/pub.dev/sqflite_darwin-2.4.2/darwin/sqflite_darwin/Sources/sqflite_darwin/SqfliteDarwinDatabaseAdditions.m"; sourceTree = "<group>"; };
+		8993B7138CD5F46DE15473F29B8E5142 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; name = PrivacyInfo.xcprivacy; path = "../../../../../../../../../../../../.pub-cache/hosted/pub.dev/sqflite_darwin-2.4.2/darwin/sqflite_darwin/Sources/sqflite_darwin/Resources/PrivacyInfo.xcprivacy"; sourceTree = "<group>"; };
+		93C6A45C6E4792269BE9BE0073839BF0 /* shared_preferences_foundation */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = shared_preferences_foundation; path = shared_preferences_foundation.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		94CC9AE8BA74C9197300C110A0A5FA49 /* ResourceBundle-sqflite_darwin_privacy-sqflite_darwin-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "ResourceBundle-sqflite_darwin_privacy-sqflite_darwin-Info.plist"; sourceTree = "<group>"; };
+		96BF45FBE2BC9AD7B2D7E56D01B5EE46 /* Pods-Runner-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-Runner-umbrella.h"; sourceTree = "<group>"; };
 		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
-		A3CCEBA0155A26DB398224C33EBA9FEB /* Pods-Runner.profile.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-Runner.profile.xcconfig"; sourceTree = "<group>"; };
-		AEC8D99A530ACD061C08061D8F72CA7B /* Pods-Runner-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-Runner-umbrella.h"; sourceTree = "<group>"; };
-		BD208963048C672BF799BC63930C188D /* Pods-Runner-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-Runner-dummy.m"; sourceTree = "<group>"; };
-		C0393A06FA0C7CABE3481ED579BAA46F /* Pods-Runner.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-Runner.release.xcconfig"; sourceTree = "<group>"; };
-		C1212018247EE27DC5AC14093272E474 /* Pods-Runner.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-Runner.modulemap"; sourceTree = "<group>"; };
-		D28D0E7EDFAABD971166790E4EE52DF0 /* Pods-Runner-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-Runner-Info.plist"; sourceTree = "<group>"; };
-		F762AA43267365DD2D913D240404E574 /* Flutter.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Flutter.debug.xcconfig; sourceTree = "<group>"; };
+		9DECF3B5C8BE7740ED9791AF5126F2F3 /* SqflitePluginPublic.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SqflitePluginPublic.h; path = "../../../../../../../../../../../../../.pub-cache/hosted/pub.dev/sqflite_darwin-2.4.2/darwin/sqflite_darwin/Sources/sqflite_darwin/include/sqflite_darwin/SqflitePluginPublic.h"; sourceTree = "<group>"; };
+		9F79F8269DC34AC56BB3D1D9652C0D86 /* Pods-Runner.profile.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-Runner.profile.xcconfig"; sourceTree = "<group>"; };
+		A1310A9339D12FA10D57F8CD02088265 /* SqfliteDarwinResultSet.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SqfliteDarwinResultSet.h; path = "../../../../../../../../../../../.pub-cache/hosted/pub.dev/sqflite_darwin-2.4.2/darwin/sqflite_darwin/Sources/sqflite_darwin/SqfliteDarwinResultSet.h"; sourceTree = "<group>"; };
+		A5B7750A509DF968622653D78663573A /* sqflite_darwin.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = sqflite_darwin.modulemap; sourceTree = "<group>"; };
+		A6EBB6828603F96E395782DE2EBFD610 /* shared_preferences_foundation-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "shared_preferences_foundation-dummy.m"; sourceTree = "<group>"; };
+		BBDB328E237E176A342E16B4FC071E58 /* SqfliteDatabase.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SqfliteDatabase.m; path = "../../../../../../../../../../../.pub-cache/hosted/pub.dev/sqflite_darwin-2.4.2/darwin/sqflite_darwin/Sources/sqflite_darwin/SqfliteDatabase.m"; sourceTree = "<group>"; };
+		C6EA98402A94995D022D330B64B5203D /* Pods-Runner-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-Runner-acknowledgements.markdown"; sourceTree = "<group>"; };
+		CDAECCF4B5E08124ED410F09FD5A5DF9 /* Pods-Runner.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-Runner.debug.xcconfig"; sourceTree = "<group>"; };
+		CE46FB5AFCD7484FFA6DB5E01C70B958 /* sqflite_darwin.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = sqflite_darwin.podspec; path = "../../../../../../../../.pub-cache/hosted/pub.dev/sqflite_darwin-2.4.2/darwin/sqflite_darwin.podspec"; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		D0650FB703A6EEC04F54D252A29639F4 /* SqfliteDatabase.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SqfliteDatabase.h; path = "../../../../../../../../../../../.pub-cache/hosted/pub.dev/sqflite_darwin-2.4.2/darwin/sqflite_darwin/Sources/sqflite_darwin/SqfliteDatabase.h"; sourceTree = "<group>"; };
+		D2FA70CA298C392CB8332ADEEDD1CE85 /* Pods-Runner.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-Runner.release.xcconfig"; sourceTree = "<group>"; };
+		D79080A6B6A596AF5390BA0CAF2D2BF2 /* SqflitePlugin.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SqflitePlugin.h; path = "../../../../../../../../../../../.pub-cache/hosted/pub.dev/sqflite_darwin-2.4.2/darwin/sqflite_darwin/Sources/sqflite_darwin/SqflitePlugin.h"; sourceTree = "<group>"; };
+		D9F2B4CB813B4BDC4D164C6E0868930A /* Pods-Runner-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-Runner-acknowledgements.plist"; sourceTree = "<group>"; };
+		DB180E772DC37817E927EEBFC9257EA1 /* SqfliteDarwinDatabase.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = SqfliteDarwinDatabase.h; path = "../../../../../../../../../../../.pub-cache/hosted/pub.dev/sqflite_darwin-2.4.2/darwin/sqflite_darwin/Sources/sqflite_darwin/SqfliteDarwinDatabase.h"; sourceTree = "<group>"; };
+		E24B71779CB1BC0B7534E9FF6D817842 /* sqflite_darwin.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = sqflite_darwin.debug.xcconfig; sourceTree = "<group>"; };
+		E9ABF90F4909401B5994B71CF2D28E56 /* shared_preferences_foundation.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = shared_preferences_foundation.modulemap; sourceTree = "<group>"; };
+		EACE40DDD6D1A869B957F7ADE9605562 /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; name = LICENSE; path = "../../../../../../../../.pub-cache/hosted/pub.dev/shared_preferences_foundation-2.5.6/LICENSE"; sourceTree = "<group>"; };
+		EE89187487BF3D9CE2C24032D734F872 /* shared_preferences_foundation-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "shared_preferences_foundation-prefix.pch"; sourceTree = "<group>"; };
+		F49C32B3B8CF59AB437BFD7314674868 /* Pods-Runner.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-Runner.modulemap"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		03BDD18CB8E53A17DA8D297022C3C6C9 /* Frameworks */ = {
+		174C2354D7E2A8F78F06F5343CD02522 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				529C7ECC03FB8277CEE7B7978E62988D /* Foundation.framework in Frameworks */,
+				BD200458BB8240FFC506B0F8EA215A47 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		26357609B94D1FF2E972AAFCB07AAA29 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9ED4DF313C9DDB6D37033AF61733E760 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6F4A37C2B67EBD14F81FB7C243D9C769 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B692336A15EBFA4C7E2D9665610D7C0B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C60368AE5AB595A6FB47AB86BB81F10B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E6B934071CC8AAC4C2F13418E980DC83 /* Foundation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		073169082810BCBCF5E55CEBBBA534F7 /* Pods-Runner */ = {
+		00D85366BD5056497E63823184F77277 /* flutterdemo */ = {
 			isa = PBXGroup;
 			children = (
-				C1212018247EE27DC5AC14093272E474 /* Pods-Runner.modulemap */,
-				0003B47382E80FC6AD098709258C8474 /* Pods-Runner-acknowledgements.markdown */,
-				44D5D9B709D3BCE4EFC8746FC2ECFD23 /* Pods-Runner-acknowledgements.plist */,
-				BD208963048C672BF799BC63930C188D /* Pods-Runner-dummy.m */,
-				D28D0E7EDFAABD971166790E4EE52DF0 /* Pods-Runner-Info.plist */,
-				AEC8D99A530ACD061C08061D8F72CA7B /* Pods-Runner-umbrella.h */,
-				86B50C99805953986BB6860117E08399 /* Pods-Runner.debug.xcconfig */,
-				A3CCEBA0155A26DB398224C33EBA9FEB /* Pods-Runner.profile.xcconfig */,
-				C0393A06FA0C7CABE3481ED579BAA46F /* Pods-Runner.release.xcconfig */,
+				69EA95588A1FE7D1AEBBD61ACD440266 /* ios */,
 			);
-			name = "Pods-Runner";
-			path = "Target Support Files/Pods-Runner";
+			name = flutterdemo;
+			path = flutterdemo;
 			sourceTree = "<group>";
 		};
-		08DF4356AF83065CFFC64AA6506EB856 /* Products */ = {
+		0143788883C57EB635EAC3A6BFCAB88D /* shared_preferences_foundation */ = {
 			isa = PBXGroup;
 			children = (
-				669E8F25E1897672BDB80B7EB784DA24 /* Pods-Runner */,
+				6132EB6399A31567FA584724A2BE6169 /* Sources */,
 			);
-			name = Products;
+			name = shared_preferences_foundation;
+			path = shared_preferences_foundation;
 			sourceTree = "<group>";
 		};
-		138D6046885F4C14424847A43E1AE19B /* Development Pods */ = {
+		0361CE4DF2EBAB0D44FFE461FACBFF2F /* sqflite_darwin */ = {
 			isa = PBXGroup;
 			children = (
-				A1E7436A584E5BD3DCBA0725BE88F1C4 /* Flutter */,
+				6E6A4A4FFE8E11E2FFC433441D5B33F5 /* darwin */,
 			);
-			name = "Development Pods";
+			name = sqflite_darwin;
+			path = sqflite_darwin;
 			sourceTree = "<group>";
 		};
-		4FC1A55C5DD663DDDCB7B31EA6F78DAB /* Support Files */ = {
+		04875D7DE625354E5C0438FA04AA3CB0 /* .symlinks */ = {
 			isa = PBXGroup;
 			children = (
-				F762AA43267365DD2D913D240404E574 /* Flutter.debug.xcconfig */,
-				501F19D297B47561CA84FCAB006DCE94 /* Flutter.release.xcconfig */,
+				DFD20D6D2C40ECF1C330E5C256F321C5 /* plugins */,
 			);
-			name = "Support Files";
-			path = "../Pods/Target Support Files/Flutter";
+			name = .symlinks;
+			path = .symlinks;
 			sourceTree = "<group>";
 		};
-		7C35E8E55BE7EA49540C8D07C9C1B024 /* Targets Support Files */ = {
+		06D2F1A5490300D344BCC56B66D7C0C3 /* .. */ = {
 			isa = PBXGroup;
 			children = (
-				073169082810BCBCF5E55CEBBBA534F7 /* Pods-Runner */,
+				EC8E0157702BDA37EA1652FF24892950 /* .. */,
 			);
-			name = "Targets Support Files";
+			name = ..;
+			path = ..;
 			sourceTree = "<group>";
 		};
-		A1E7436A584E5BD3DCBA0725BE88F1C4 /* Flutter */ = {
+		08EA6A8D3DD26652E49153ABE1E9E583 /* .. */ = {
 			isa = PBXGroup;
 			children = (
-				B0BC0C51AEF23F15590E6540C7BBACFF /* Pod */,
-				4FC1A55C5DD663DDDCB7B31EA6F78DAB /* Support Files */,
+				DBBA70ACB9EE7F66C66BC5064AE5599B /* .. */,
+			);
+			name = ..;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		0CE92EDB55A6D18D65A17493C799052A /* darwin */ = {
+			isa = PBXGroup;
+			children = (
+				0143788883C57EB635EAC3A6BFCAB88D /* shared_preferences_foundation */,
+			);
+			name = darwin;
+			path = darwin;
+			sourceTree = "<group>";
+		};
+		0D7E22DF11FDEF92ACA5EB72CEAF9EEB /* flutterdemo */ = {
+			isa = PBXGroup;
+			children = (
+				5083AB63877F61318CA5C0A2561E299E /* ios */,
+			);
+			name = flutterdemo;
+			path = flutterdemo;
+			sourceTree = "<group>";
+		};
+		16192A7AAFB550385856456012D09133 /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				BEEB09C35E9C32889D5BD033695983C1 /* .. */,
+			);
+			name = ..;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		1972F761868D230A41531217B43F3935 /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				2610C19014CB30A1B8F6CDAAAC3A2BFE /* ws */,
+			);
+			name = ..;
+			path = .;
+			sourceTree = "<group>";
+		};
+		1A45CD0F8D65DE80AA3371FBBDD1B407 /* darwin */ = {
+			isa = PBXGroup;
+			children = (
+				39E96B5DCA068B2DB348775DD9D0D017 /* sqflite_darwin */,
+			);
+			name = darwin;
+			path = darwin;
+			sourceTree = "<group>";
+		};
+		1D05BF291741F06A80CB23B236220044 /* shared_preferences_foundation */ = {
+			isa = PBXGroup;
+			children = (
+				82A6830585F6872C3BAB0F267EA953A9 /* messages.g.swift */,
+				2C7D10BB4F772103E1E797319B669700 /* SharedPreferencesPlugin.swift */,
+			);
+			name = shared_preferences_foundation;
+			path = shared_preferences_foundation;
+			sourceTree = "<group>";
+		};
+		1E459B0CB35328332D6C9AF7306ED504 /* Flutter */ = {
+			isa = PBXGroup;
+			children = (
+				A790CF64E56A669D7719BCAFD9FBD049 /* Pod */,
+				C8468D4413A9C8DB3DECA068809F4490 /* Support Files */,
 			);
 			name = Flutter;
 			path = ../Flutter;
 			sourceTree = "<group>";
 		};
-		B0BC0C51AEF23F15590E6540C7BBACFF /* Pod */ = {
+		2610C19014CB30A1B8F6CDAAAC3A2BFE /* ws */ = {
 			isa = PBXGroup;
 			children = (
-				9A660B785C0E214CCC3E5116CE736647 /* Flutter.podspec */,
+				377C1F77BF499286A173B518BC8B7DDB /* projects */,
+			);
+			name = ws;
+			path = ws;
+			sourceTree = "<group>";
+		};
+		2870DB1105811F10AA727C3FF340A42B /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				60D86EBA94A3BDB56F65529FD6F27466 /* shared_preferences_foundation */,
+			);
+			name = Sources;
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		299A5C4E3A12A22CA6C4A37401FE34C9 /* sqflite_darwin */ = {
+			isa = PBXGroup;
+			children = (
+				04B360DE73137E281026B192276F8FF5 /* SqfliteImportPublic.h */,
+				9DECF3B5C8BE7740ED9791AF5126F2F3 /* SqflitePluginPublic.h */,
+			);
+			name = sqflite_darwin;
+			path = sqflite_darwin;
+			sourceTree = "<group>";
+		};
+		2C0B0D796C5283898DE8795E9D2F2C51 /* ws */ = {
+			isa = PBXGroup;
+			children = (
+				D6005517DA98F73DDF0F406492A46B49 /* projects */,
+			);
+			name = ws;
+			path = ws;
+			sourceTree = "<group>";
+		};
+		377C1F77BF499286A173B518BC8B7DDB /* projects */ = {
+			isa = PBXGroup;
+			children = (
+				0D7E22DF11FDEF92ACA5EB72CEAF9EEB /* flutterdemo */,
+			);
+			name = projects;
+			path = projects;
+			sourceTree = "<group>";
+		};
+		39E96B5DCA068B2DB348775DD9D0D017 /* sqflite_darwin */ = {
+			isa = PBXGroup;
+			children = (
+				E823EC4BB858F36DDEE47F8424077353 /* Sources */,
+			);
+			name = sqflite_darwin;
+			path = sqflite_darwin;
+			sourceTree = "<group>";
+		};
+		3A06E6902313F2674ADA053322999C8E /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				1FF8980D47871B966355B4DB5EE9804B /* PrivacyInfo.xcprivacy */,
+			);
+			name = Resources;
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		447A9639335BD0854F03E1D9689CD06F /* sqflite_darwin */ = {
+			isa = PBXGroup;
+			children = (
+				B38356DB3324BF9F7717E7105C91113D /* Resources */,
+			);
+			name = sqflite_darwin;
+			path = sqflite_darwin;
+			sourceTree = "<group>";
+		};
+		44FA052BA97CDA76D9420E641571B579 /* .symlinks */ = {
+			isa = PBXGroup;
+			children = (
+				F814CD1FD507DD0FC81D0DBF15BB5178 /* plugins */,
+			);
+			name = .symlinks;
+			path = .symlinks;
+			sourceTree = "<group>";
+		};
+		478A70A6428FD083BE4236B83E7B02D9 /* projects */ = {
+			isa = PBXGroup;
+			children = (
+				AAE0EA645F2828690FAD207E6622C222 /* flutterdemo */,
+			);
+			name = projects;
+			path = projects;
+			sourceTree = "<group>";
+		};
+		483C9CF8AB7AE96BF45AE2C6A0611748 /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				08EA6A8D3DD26652E49153ABE1E9E583 /* .. */,
+			);
+			name = ..;
+			path = "../../../../../../../../.pub-cache/hosted/pub.dev/sqflite_darwin-2.4.2/darwin/sqflite_darwin/Sources";
+			sourceTree = "<group>";
+		};
+		48634AB0BB347243243901C6558D3458 /* ios */ = {
+			isa = PBXGroup;
+			children = (
+				FBD9EA9BC0EC4E7877A1069BA15D694E /* .symlinks */,
+			);
+			name = ios;
+			path = ios;
+			sourceTree = "<group>";
+		};
+		4A0006454045DF2EBB76D4716AC96751 /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				6C25D2C29B643D8870EDBD87E6053BDF /* .. */,
+			);
+			name = ..;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		4A21799FBEA0E3ED7083C45BD35272F2 /* shared_preferences_foundation */ = {
+			isa = PBXGroup;
+			children = (
+				0CE92EDB55A6D18D65A17493C799052A /* darwin */,
+			);
+			name = shared_preferences_foundation;
+			path = shared_preferences_foundation;
+			sourceTree = "<group>";
+		};
+		4D13A0A69929BC4AA7293BC91BAA2FAB /* shared_preferences_foundation */ = {
+			isa = PBXGroup;
+			children = (
+				EC00D8789C599C7B3F60812EA45CB829 /* .. */,
+				A42E60E0973F5DA9675E83801A191BD1 /* Pod */,
+				8490C8C0C9BB10932A10DED1F89C7AC4 /* Support Files */,
+			);
+			name = shared_preferences_foundation;
+			path = ../.symlinks/plugins/shared_preferences_foundation/darwin;
+			sourceTree = "<group>";
+		};
+		4D84D2C6120078E8A054C8D885C5A6C8 /* ws */ = {
+			isa = PBXGroup;
+			children = (
+				478A70A6428FD083BE4236B83E7B02D9 /* projects */,
+			);
+			name = ws;
+			path = ws;
+			sourceTree = "<group>";
+		};
+		5083AB63877F61318CA5C0A2561E299E /* ios */ = {
+			isa = PBXGroup;
+			children = (
+				04875D7DE625354E5C0438FA04AA3CB0 /* .symlinks */,
+			);
+			name = ios;
+			path = ios;
+			sourceTree = "<group>";
+		};
+		512739743CA9AD76658B5CC375678D79 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				F08B6B29B7E3E8463F0E3DE30A19B6C6 /* sqflite_darwin */,
+			);
+			name = Sources;
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		522D57BA53958B39A6BD234AB88466AC /* sqflite_darwin */ = {
+			isa = PBXGroup;
+			children = (
+				512739743CA9AD76658B5CC375678D79 /* Sources */,
+			);
+			name = sqflite_darwin;
+			path = sqflite_darwin;
+			sourceTree = "<group>";
+		};
+		54E353293329500BB1BDAF006379DC16 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				669E8F25E1897672BDB80B7EB784DA24 /* Pods-Runner */,
+				93C6A45C6E4792269BE9BE0073839BF0 /* shared_preferences_foundation */,
+				0652FCE3FC19056983AABE058B3CC45B /* shared_preferences_foundation-shared_preferences_foundation_privacy */,
+				4FE20B1CF8B318A8D9591ED1587D7592 /* sqflite_darwin */,
+				071549DBDD4BFC0BD7D2715539015DC2 /* sqflite_darwin-sqflite_darwin_privacy */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		5AB404A2865EC7A402E8CD62A11BF0C3 /* shared_preferences_foundation */ = {
+			isa = PBXGroup;
+			children = (
+				2870DB1105811F10AA727C3FF340A42B /* Sources */,
+			);
+			name = shared_preferences_foundation;
+			path = shared_preferences_foundation;
+			sourceTree = "<group>";
+		};
+		5B38C101EEDE04CD4FFE285903CB7B21 /* include */ = {
+			isa = PBXGroup;
+			children = (
+				299A5C4E3A12A22CA6C4A37401FE34C9 /* sqflite_darwin */,
+			);
+			name = include;
+			path = include;
+			sourceTree = "<group>";
+		};
+		5D185458937D5A45BD13511FE2AB8D88 /* plugins */ = {
+			isa = PBXGroup;
+			children = (
+				0361CE4DF2EBAB0D44FFE461FACBFF2F /* sqflite_darwin */,
+			);
+			name = plugins;
+			path = plugins;
+			sourceTree = "<group>";
+		};
+		6042A60F49D2C01FDEA85A9648B1A85C /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				CA7A1BE0E5C800BDD3EABA1B93F4CA2D /* .. */,
+			);
+			name = ..;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		60D86EBA94A3BDB56F65529FD6F27466 /* shared_preferences_foundation */ = {
+			isa = PBXGroup;
+			children = (
+				3A06E6902313F2674ADA053322999C8E /* Resources */,
+			);
+			name = shared_preferences_foundation;
+			path = shared_preferences_foundation;
+			sourceTree = "<group>";
+		};
+		6132EB6399A31567FA584724A2BE6169 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				1D05BF291741F06A80CB23B236220044 /* shared_preferences_foundation */,
+			);
+			name = Sources;
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		69EA95588A1FE7D1AEBBD61ACD440266 /* ios */ = {
+			isa = PBXGroup;
+			children = (
+				F14B74309F943786E9BBD11B55B49F1D /* .symlinks */,
+			);
+			name = ios;
+			path = ios;
+			sourceTree = "<group>";
+		};
+		6B7929227CCB8D826AC4E240B50BC593 /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				F0421E45ED02F44BE14D4D28B04C6253 /* .. */,
+			);
+			name = ..;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		6C25D2C29B643D8870EDBD87E6053BDF /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				1972F761868D230A41531217B43F3935 /* .. */,
+				C9801FBE71F95D1C5BFA30632A33EFF1 /* ws */,
+			);
+			name = ..;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		6E6A4A4FFE8E11E2FFC433441D5B33F5 /* darwin */ = {
+			isa = PBXGroup;
+			children = (
+				522D57BA53958B39A6BD234AB88466AC /* sqflite_darwin */,
+			);
+			name = darwin;
+			path = darwin;
+			sourceTree = "<group>";
+		};
+		6F33ACCBCF0F5E634455D8204F83E300 /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				732F5FB12072C35258B549BB693F14B5 /* .. */,
+				2C0B0D796C5283898DE8795E9D2F2C51 /* ws */,
+			);
+			name = ..;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		71842A351F79DBA627A4B1896E046C24 /* flutterdemo */ = {
+			isa = PBXGroup;
+			children = (
+				FF627072C689839EEFEEB5AE8D2A0B7C /* ios */,
+			);
+			name = flutterdemo;
+			path = flutterdemo;
+			sourceTree = "<group>";
+		};
+		732F5FB12072C35258B549BB693F14B5 /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				4D84D2C6120078E8A054C8D885C5A6C8 /* ws */,
+			);
+			name = ..;
+			path = .;
+			sourceTree = "<group>";
+		};
+		791C6E4B424AF06279F8918FA67B8ED6 /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				7B0D67477903E1EB8D6A9F9AF51BC5CC /* Pods-Runner */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		7A9ADDBC7F925A6D4F6E09E13ED6AA6F /* projects */ = {
+			isa = PBXGroup;
+			children = (
+				71842A351F79DBA627A4B1896E046C24 /* flutterdemo */,
+			);
+			name = projects;
+			path = projects;
+			sourceTree = "<group>";
+		};
+		7B0D67477903E1EB8D6A9F9AF51BC5CC /* Pods-Runner */ = {
+			isa = PBXGroup;
+			children = (
+				F49C32B3B8CF59AB437BFD7314674868 /* Pods-Runner.modulemap */,
+				C6EA98402A94995D022D330B64B5203D /* Pods-Runner-acknowledgements.markdown */,
+				D9F2B4CB813B4BDC4D164C6E0868930A /* Pods-Runner-acknowledgements.plist */,
+				7B3C932BD54DBB963102A89E0F9E3948 /* Pods-Runner-dummy.m */,
+				317C26B9A7CEDD34ADE8F37FAAB7AC20 /* Pods-Runner-frameworks.sh */,
+				51825CD8F0558EFA53D9510F0E5BFA16 /* Pods-Runner-Info.plist */,
+				96BF45FBE2BC9AD7B2D7E56D01B5EE46 /* Pods-Runner-umbrella.h */,
+				CDAECCF4B5E08124ED410F09FD5A5DF9 /* Pods-Runner.debug.xcconfig */,
+				9F79F8269DC34AC56BB3D1D9652C0D86 /* Pods-Runner.profile.xcconfig */,
+				D2FA70CA298C392CB8332ADEEDD1CE85 /* Pods-Runner.release.xcconfig */,
+			);
+			name = "Pods-Runner";
+			path = "Target Support Files/Pods-Runner";
+			sourceTree = "<group>";
+		};
+		8490C8C0C9BB10932A10DED1F89C7AC4 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				00DB80185823E440822FE0A0F6E12625 /* ResourceBundle-shared_preferences_foundation_privacy-shared_preferences_foundation-Info.plist */,
+				E9ABF90F4909401B5994B71CF2D28E56 /* shared_preferences_foundation.modulemap */,
+				A6EBB6828603F96E395782DE2EBFD610 /* shared_preferences_foundation-dummy.m */,
+				315E532A68FCA91626A2ACF47CBF3808 /* shared_preferences_foundation-Info.plist */,
+				EE89187487BF3D9CE2C24032D734F872 /* shared_preferences_foundation-prefix.pch */,
+				769C21DF30D60BB6286095BD06169E9B /* shared_preferences_foundation-umbrella.h */,
+				3EA9FF962D03F7C3C4F80224FAECE4C9 /* shared_preferences_foundation.debug.xcconfig */,
+				56571E9A53694BDCCA1AA31DA41875FF /* shared_preferences_foundation.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../../../../Pods/Target Support Files/shared_preferences_foundation";
+			sourceTree = "<group>";
+		};
+		98D42E42E55EDAD1EA7C5CDE45423583 /* sqflite_darwin */ = {
+			isa = PBXGroup;
+			children = (
+				483C9CF8AB7AE96BF45AE2C6A0611748 /* .. */,
+				E4F71A64C40CCA4C826CDAD7406FCEC8 /* Pod */,
+				FFAA0AC2A93BD9A626395DB38E7FDE53 /* Support Files */,
+			);
+			name = sqflite_darwin;
+			path = ../.symlinks/plugins/sqflite_darwin/darwin;
+			sourceTree = "<group>";
+		};
+		A42E60E0973F5DA9675E83801A191BD1 /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				EACE40DDD6D1A869B957F7ADE9605562 /* LICENSE */,
+				83091233B0D19CDD1DF88942FD8A5588 /* shared_preferences_foundation.podspec */,
 			);
 			name = Pod;
+			sourceTree = "<group>";
+		};
+		A790CF64E56A669D7719BCAFD9FBD049 /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				5447FA6B8C250FADB8AE3AF5C7F55C29 /* Flutter.podspec */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+		AAE0EA645F2828690FAD207E6622C222 /* flutterdemo */ = {
+			isa = PBXGroup;
+			children = (
+				48634AB0BB347243243901C6558D3458 /* ios */,
+			);
+			name = flutterdemo;
+			path = flutterdemo;
+			sourceTree = "<group>";
+		};
+		AE325A5BC140B0B6038BB85AAF503C04 /* Development Pods */ = {
+			isa = PBXGroup;
+			children = (
+				1E459B0CB35328332D6C9AF7306ED504 /* Flutter */,
+				4D13A0A69929BC4AA7293BC91BAA2FAB /* shared_preferences_foundation */,
+				98D42E42E55EDAD1EA7C5CDE45423583 /* sqflite_darwin */,
+			);
+			name = "Development Pods";
+			sourceTree = "<group>";
+		};
+		B38356DB3324BF9F7717E7105C91113D /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				8993B7138CD5F46DE15473F29B8E5142 /* PrivacyInfo.xcprivacy */,
+			);
+			name = Resources;
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		BD5A1CA4B1C6CF1BDA153BC21FEB9D13 /* darwin */ = {
+			isa = PBXGroup;
+			children = (
+				5AB404A2865EC7A402E8CD62A11BF0C3 /* shared_preferences_foundation */,
+			);
+			name = darwin;
+			path = darwin;
+			sourceTree = "<group>";
+		};
+		BEEB09C35E9C32889D5BD033695983C1 /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				CD5CA96DEEBC844269247EB0397D7B9D /* .. */,
+			);
+			name = ..;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		C6820F41782598217216806EEF80E30B /* plugins */ = {
+			isa = PBXGroup;
+			children = (
+				F89FE11284A6985B9A5C5E381F29F111 /* sqflite_darwin */,
+			);
+			name = plugins;
+			path = plugins;
+			sourceTree = "<group>";
+		};
+		C8468D4413A9C8DB3DECA068809F4490 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				43B100BBB462F1A47CC64EC98BD56B24 /* Flutter.debug.xcconfig */,
+				30D53F9A8320052A227F5A49969E998E /* Flutter.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Pods/Target Support Files/Flutter";
+			sourceTree = "<group>";
+		};
+		C9801FBE71F95D1C5BFA30632A33EFF1 /* ws */ = {
+			isa = PBXGroup;
+			children = (
+				7A9ADDBC7F925A6D4F6E09E13ED6AA6F /* projects */,
+			);
+			name = ws;
+			path = ws;
+			sourceTree = "<group>";
+		};
+		CA7A1BE0E5C800BDD3EABA1B93F4CA2D /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				06D2F1A5490300D344BCC56B66D7C0C3 /* .. */,
+			);
+			name = ..;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		CD5CA96DEEBC844269247EB0397D7B9D /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				6B7929227CCB8D826AC4E240B50BC593 /* .. */,
+			);
+			name = ..;
+			path = ..;
 			sourceTree = "<group>";
 		};
 		CF1408CF629C7361332E53B88F7BD30C = {
 			isa = PBXGroup;
 			children = (
 				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
-				138D6046885F4C14424847A43E1AE19B /* Development Pods */,
+				AE325A5BC140B0B6038BB85AAF503C04 /* Development Pods */,
 				D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */,
-				08DF4356AF83065CFFC64AA6506EB856 /* Products */,
-				7C35E8E55BE7EA49540C8D07C9C1B024 /* Targets Support Files */,
+				54E353293329500BB1BDAF006379DC16 /* Products */,
+				791C6E4B424AF06279F8918FA67B8ED6 /* Targets Support Files */,
 			);
 			sourceTree = "<group>";
 		};
@@ -152,6 +834,33 @@
 			name = Frameworks;
 			sourceTree = "<group>";
 		};
+		D6005517DA98F73DDF0F406492A46B49 /* projects */ = {
+			isa = PBXGroup;
+			children = (
+				00D85366BD5056497E63823184F77277 /* flutterdemo */,
+			);
+			name = projects;
+			path = projects;
+			sourceTree = "<group>";
+		};
+		DBBA70ACB9EE7F66C66BC5064AE5599B /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				6042A60F49D2C01FDEA85A9648B1A85C /* .. */,
+			);
+			name = ..;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		DFD20D6D2C40ECF1C330E5C256F321C5 /* plugins */ = {
+			isa = PBXGroup;
+			children = (
+				F407303C522C8830F3510CCB89622E42 /* shared_preferences_foundation */,
+			);
+			name = plugins;
+			path = plugins;
+			sourceTree = "<group>";
+		};
 		E4801F62A6B08CD9B5410329F1A18FDE /* iOS */ = {
 			isa = PBXGroup;
 			children = (
@@ -160,38 +869,287 @@
 			name = iOS;
 			sourceTree = "<group>";
 		};
+		E4F71A64C40CCA4C826CDAD7406FCEC8 /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				769713757577BF4AC6CBFCB368C10CB8 /* LICENSE */,
+				4070900E5A4B30D1B4B7747210BE0AE3 /* README.md */,
+				CE46FB5AFCD7484FFA6DB5E01C70B958 /* sqflite_darwin.podspec */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+		E823EC4BB858F36DDEE47F8424077353 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				447A9639335BD0854F03E1D9689CD06F /* sqflite_darwin */,
+			);
+			name = Sources;
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		EC00D8789C599C7B3F60812EA45CB829 /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				16192A7AAFB550385856456012D09133 /* .. */,
+			);
+			name = ..;
+			path = "../../../../../../../../.pub-cache/hosted/pub.dev/shared_preferences_foundation-2.5.6/darwin/shared_preferences_foundation/Sources";
+			sourceTree = "<group>";
+		};
+		EC8E0157702BDA37EA1652FF24892950 /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				6F33ACCBCF0F5E634455D8204F83E300 /* .. */,
+			);
+			name = ..;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		F0421E45ED02F44BE14D4D28B04C6253 /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				4A0006454045DF2EBB76D4716AC96751 /* .. */,
+			);
+			name = ..;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		F08B6B29B7E3E8463F0E3DE30A19B6C6 /* sqflite_darwin */ = {
+			isa = PBXGroup;
+			children = (
+				0FE1690C681176A3B231B27259681087 /* SqfliteCursor.h */,
+				5AAA0B9B3BEFB0FD547219DE8B5C312E /* SqfliteCursor.m */,
+				DB180E772DC37817E927EEBFC9257EA1 /* SqfliteDarwinDatabase.h */,
+				632EA7A3A93BAB5843FCCCA8A8E54B6C /* SqfliteDarwinDatabase.m */,
+				3DB1447E097CA2B0D5E9A56D54F97B9C /* SqfliteDarwinDatabaseAdditions.h */,
+				85220A83B2413CD493E3FE4E91F232AE /* SqfliteDarwinDatabaseAdditions.m */,
+				31A488AD80AB99DCF87DEF41888EC1ED /* SqfliteDarwinDatabaseQueue.h */,
+				11C0988CE845827BF3EEE86B72652376 /* SqfliteDarwinDatabaseQueue.m */,
+				7831CB43E88C71B6FFC7298B10640DEC /* SqfliteDarwinDB.h */,
+				4C6F2B091FB5ED139F5026641501E801 /* SqfliteDarwinImport.h */,
+				A1310A9339D12FA10D57F8CD02088265 /* SqfliteDarwinResultSet.h */,
+				1D26F61B82EE7901502872DC606749D0 /* SqfliteDarwinResultSet.m */,
+				D0650FB703A6EEC04F54D252A29639F4 /* SqfliteDatabase.h */,
+				BBDB328E237E176A342E16B4FC071E58 /* SqfliteDatabase.m */,
+				0DC6CDE0CDD5791A9F528A266692376D /* SqfliteImport.h */,
+				5B62426B1A3CA0F1ED87FC674B870BDA /* SqfliteOperation.h */,
+				6DC3EFBBB243E38680E6D5BD3B42D8C5 /* SqfliteOperation.m */,
+				D79080A6B6A596AF5390BA0CAF2D2BF2 /* SqflitePlugin.h */,
+				1F9C9535CDA25D379344EC8E6AF1C45A /* SqflitePlugin.m */,
+				5B38C101EEDE04CD4FFE285903CB7B21 /* include */,
+			);
+			name = sqflite_darwin;
+			path = sqflite_darwin;
+			sourceTree = "<group>";
+		};
+		F14B74309F943786E9BBD11B55B49F1D /* .symlinks */ = {
+			isa = PBXGroup;
+			children = (
+				5D185458937D5A45BD13511FE2AB8D88 /* plugins */,
+			);
+			name = .symlinks;
+			path = .symlinks;
+			sourceTree = "<group>";
+		};
+		F407303C522C8830F3510CCB89622E42 /* shared_preferences_foundation */ = {
+			isa = PBXGroup;
+			children = (
+				BD5A1CA4B1C6CF1BDA153BC21FEB9D13 /* darwin */,
+			);
+			name = shared_preferences_foundation;
+			path = shared_preferences_foundation;
+			sourceTree = "<group>";
+		};
+		F814CD1FD507DD0FC81D0DBF15BB5178 /* plugins */ = {
+			isa = PBXGroup;
+			children = (
+				4A21799FBEA0E3ED7083C45BD35272F2 /* shared_preferences_foundation */,
+			);
+			name = plugins;
+			path = plugins;
+			sourceTree = "<group>";
+		};
+		F89FE11284A6985B9A5C5E381F29F111 /* sqflite_darwin */ = {
+			isa = PBXGroup;
+			children = (
+				1A45CD0F8D65DE80AA3371FBBDD1B407 /* darwin */,
+			);
+			name = sqflite_darwin;
+			path = sqflite_darwin;
+			sourceTree = "<group>";
+		};
+		FBD9EA9BC0EC4E7877A1069BA15D694E /* .symlinks */ = {
+			isa = PBXGroup;
+			children = (
+				C6820F41782598217216806EEF80E30B /* plugins */,
+			);
+			name = .symlinks;
+			path = .symlinks;
+			sourceTree = "<group>";
+		};
+		FF627072C689839EEFEEB5AE8D2A0B7C /* ios */ = {
+			isa = PBXGroup;
+			children = (
+				44FA052BA97CDA76D9420E641571B579 /* .symlinks */,
+			);
+			name = ios;
+			path = ios;
+			sourceTree = "<group>";
+		};
+		FFAA0AC2A93BD9A626395DB38E7FDE53 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				94CC9AE8BA74C9197300C110A0A5FA49 /* ResourceBundle-sqflite_darwin_privacy-sqflite_darwin-Info.plist */,
+				A5B7750A509DF968622653D78663573A /* sqflite_darwin.modulemap */,
+				0BE0D3B4227541196A2FD7F803FDAA99 /* sqflite_darwin-dummy.m */,
+				05D423FDB16FE998A260BBC9EDA76CFB /* sqflite_darwin-Info.plist */,
+				085F192525F806314E229F3569EB115A /* sqflite_darwin-prefix.pch */,
+				75A7CCAB4BA504B340FD520AF63016EE /* sqflite_darwin-umbrella.h */,
+				E24B71779CB1BC0B7534E9FF6D817842 /* sqflite_darwin.debug.xcconfig */,
+				3765A78EFBF74C789F34434A8E359029 /* sqflite_darwin.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../../../../Pods/Target Support Files/sqflite_darwin";
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXHeadersBuildPhase section */
-		DA03473AFD0409E6AD140E5916606812 /* Headers */ = {
+		7D658CCB2512BD58C633CB8B2095F6C3 /* Headers */ = {
 			isa = PBXHeadersBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				7EC578FA44FF67A6C0885F2DDD7875DF /* Pods-Runner-umbrella.h in Headers */,
+				48ABC9CC212358D168731AEE56729598 /* shared_preferences_foundation-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A68C5F7E7ED2DC561D219562C09BB396 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D48210CEBF1E59F5F8734D54807E1AC4 /* sqflite_darwin-umbrella.h in Headers */,
+				D3426EBD579382FAABDA389CB6E501BA /* SqfliteCursor.h in Headers */,
+				CCF39370AA2AABB32D09954B0E54FF87 /* SqfliteDarwinDatabase.h in Headers */,
+				739EC88543AF71382B6123475F705765 /* SqfliteDarwinDatabaseAdditions.h in Headers */,
+				83D1C60351635FF8CFDA5442CF747593 /* SqfliteDarwinDatabaseQueue.h in Headers */,
+				97974575D1A3771F93850BB0E11068D6 /* SqfliteDarwinDB.h in Headers */,
+				AE62971A2710AD52532920E62AA792F8 /* SqfliteDarwinImport.h in Headers */,
+				8742837ABC25A1D534108CDCCC41E7CF /* SqfliteDarwinResultSet.h in Headers */,
+				0A251261213B437C13AF1F99F85E1E38 /* SqfliteDatabase.h in Headers */,
+				5DAB87811FA33BBC2EEB36EF3433E977 /* SqfliteImport.h in Headers */,
+				539574E9A2A2D5A3BA9722837F512DC4 /* SqfliteImportPublic.h in Headers */,
+				526C92AB71047D3508EDEECF1B48F9DB /* SqfliteOperation.h in Headers */,
+				0F45C3755186F1D8F4E0945FB07931DD /* SqflitePlugin.h in Headers */,
+				4AC8A02C8C540AAEDDE98D424D4F7AD4 /* SqflitePluginPublic.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CAD3CB345EB1A234C5113811D1C93F84 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				77A13898D9E64E713D37FCB5B78DE0A5 /* Pods-Runner-umbrella.h in Headers */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXHeadersBuildPhase section */
 
 /* Begin PBXNativeTarget section */
-		8B74B458B450D74B75744B87BD747314 /* Pods-Runner */ = {
+		6178324C15B5DCE31C127429F0C8EE8F /* sqflite_darwin */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = F37D0FDE13EBA9EA4C8CA79D8E6A3FE8 /* Build configuration list for PBXNativeTarget "Pods-Runner" */;
+			buildConfigurationList = 84AAE47AFE07B5E560E9FE58ABDEEEDA /* Build configuration list for PBXNativeTarget "sqflite_darwin" */;
 			buildPhases = (
-				DA03473AFD0409E6AD140E5916606812 /* Headers */,
-				1B9498865408DBBF1FCB7496724C0D8D /* Sources */,
-				03BDD18CB8E53A17DA8D297022C3C6C9 /* Frameworks */,
-				7FDA99125CC5ACD720956811377C89ED /* Resources */,
+				A68C5F7E7ED2DC561D219562C09BB396 /* Headers */,
+				85F611869208A646B549018BCB5A4528 /* Sources */,
+				174C2354D7E2A8F78F06F5343CD02522 /* Frameworks */,
+				2A31367DF3EAEB8BCF9F9579F4B65AF6 /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				7026799B965C835257B175379CD86905 /* PBXTargetDependency */,
+				6F616CDEAEB889F86747754F52654101 /* PBXTargetDependency */,
+				727F48B68D5B15CD22C5EF4D114E360B /* PBXTargetDependency */,
+			);
+			name = sqflite_darwin;
+			productName = sqflite_darwin;
+			productReference = 4FE20B1CF8B318A8D9591ED1587D7592 /* sqflite_darwin */;
+			productType = "com.apple.product-type.framework";
+		};
+		8B74B458B450D74B75744B87BD747314 /* Pods-Runner */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 994F72551D50819F6C5073FF76000BDC /* Build configuration list for PBXNativeTarget "Pods-Runner" */;
+			buildPhases = (
+				CAD3CB345EB1A234C5113811D1C93F84 /* Headers */,
+				590C805588EFFD21A7E0B44F22D5E2BE /* Sources */,
+				26357609B94D1FF2E972AAFCB07AAA29 /* Frameworks */,
+				AA35BFCB2F2986B13B8F1658F40F876B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9A23FB9FA4F9B52A34E2062C546CBCAB /* PBXTargetDependency */,
+				93CD58DBDE7C4FC9B7881CAE560DBBE9 /* PBXTargetDependency */,
+				4735B65734408CDD634ABDF09A8FF766 /* PBXTargetDependency */,
 			);
 			name = "Pods-Runner";
 			productName = Pods_Runner;
 			productReference = 669E8F25E1897672BDB80B7EB784DA24 /* Pods-Runner */;
 			productType = "com.apple.product-type.framework";
+		};
+		9F5CAB8B25787EBAAFCC237AEDC74E2D /* sqflite_darwin-sqflite_darwin_privacy */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D4640AD9E84B9756AD76EA04C840C021 /* Build configuration list for PBXNativeTarget "sqflite_darwin-sqflite_darwin_privacy" */;
+			buildPhases = (
+				B6B253B816021EF9A845B0FDF97A9320 /* Sources */,
+				B692336A15EBFA4C7E2D9665610D7C0B /* Frameworks */,
+				3EDA1C180982572CB9B88A0372208033 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "sqflite_darwin-sqflite_darwin_privacy";
+			productName = sqflite_darwin_privacy;
+			productReference = 071549DBDD4BFC0BD7D2715539015DC2 /* sqflite_darwin-sqflite_darwin_privacy */;
+			productType = "com.apple.product-type.bundle";
+		};
+		AB5EE685B22D01885ADD930538E8DD3C /* shared_preferences_foundation */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 51E44378D0EE45FC26653A27A9669C35 /* Build configuration list for PBXNativeTarget "shared_preferences_foundation" */;
+			buildPhases = (
+				7D658CCB2512BD58C633CB8B2095F6C3 /* Headers */,
+				413B07111961A3E5A9004A9C5FEDBC18 /* Sources */,
+				C60368AE5AB595A6FB47AB86BB81F10B /* Frameworks */,
+				B0C1F9DA0908C6404D0A7A4254A1F50F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E6301EC295552937E8B94346B357D6D7 /* PBXTargetDependency */,
+				3AD9AD2EF16BF35467EE53FE04A81636 /* PBXTargetDependency */,
+			);
+			name = shared_preferences_foundation;
+			productName = shared_preferences_foundation;
+			productReference = 93C6A45C6E4792269BE9BE0073839BF0 /* shared_preferences_foundation */;
+			productType = "com.apple.product-type.framework";
+		};
+		B6AF8B7CEAF6321719ABBC7E770624DA /* shared_preferences_foundation-shared_preferences_foundation_privacy */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 669E2E789A6521C90D31744E67578A45 /* Build configuration list for PBXNativeTarget "shared_preferences_foundation-shared_preferences_foundation_privacy" */;
+			buildPhases = (
+				C52122A25145F24D8B9BC5B8B91A6846 /* Sources */,
+				6F4A37C2B67EBD14F81FB7C243D9C769 /* Frameworks */,
+				A2B3858452B5F6F466B5442D8ED92E01 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "shared_preferences_foundation-shared_preferences_foundation_privacy";
+			productName = shared_preferences_foundation_privacy;
+			productReference = 0652FCE3FC19056983AABE058B3CC45B /* shared_preferences_foundation-shared_preferences_foundation_privacy */;
+			productType = "com.apple.product-type.bundle";
 		};
 /* End PBXNativeTarget section */
 
@@ -213,47 +1171,221 @@
 			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
 			minimizedProjectReferenceProxies = 0;
 			preferredProjectObjectVersion = 77;
-			productRefGroup = 08DF4356AF83065CFFC64AA6506EB856 /* Products */;
+			productRefGroup = 54E353293329500BB1BDAF006379DC16 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				1EFDDC32A34D56D411E640A81DCD9E73 /* Flutter */,
 				8B74B458B450D74B75744B87BD747314 /* Pods-Runner */,
+				AB5EE685B22D01885ADD930538E8DD3C /* shared_preferences_foundation */,
+				B6AF8B7CEAF6321719ABBC7E770624DA /* shared_preferences_foundation-shared_preferences_foundation_privacy */,
+				6178324C15B5DCE31C127429F0C8EE8F /* sqflite_darwin */,
+				9F5CAB8B25787EBAAFCC237AEDC74E2D /* sqflite_darwin-sqflite_darwin_privacy */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		7FDA99125CC5ACD720956811377C89ED /* Resources */ = {
+		2A31367DF3EAEB8BCF9F9579F4B65AF6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BA582B8FC100119E53525F87B43AD8DC /* sqflite_darwin-sqflite_darwin_privacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3EDA1C180982572CB9B88A0372208033 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6F5B61671296CD252609B91A6169193E /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A2B3858452B5F6F466B5442D8ED92E01 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2949786ABD4CC29CF6B6CB89EA033FB7 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA35BFCB2F2986B13B8F1658F40F876B /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		B0C1F9DA0908C6404D0A7A4254A1F50F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B7C67D475D63B3D6501863172F8AD35F /* shared_preferences_foundation-shared_preferences_foundation_privacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		1B9498865408DBBF1FCB7496724C0D8D /* Sources */ = {
+		413B07111961A3E5A9004A9C5FEDBC18 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				734759B1953B1D497858F84C85342DC8 /* Pods-Runner-dummy.m in Sources */,
+				4E1135B5C6369947D66F1F7B0549802E /* messages.g.swift in Sources */,
+				D2A52C6979E7137696C04242485D21EC /* shared_preferences_foundation-dummy.m in Sources */,
+				24F8489B7B8A6AE7872B4A3469A546C3 /* SharedPreferencesPlugin.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		590C805588EFFD21A7E0B44F22D5E2BE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				877D65E327D7A1E3FEACFA02F13F59F0 /* Pods-Runner-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		85F611869208A646B549018BCB5A4528 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				338767F71B0307EF3F31F230E1E35658 /* sqflite_darwin-dummy.m in Sources */,
+				03868254FA6D6A0265148863146BA67D /* SqfliteCursor.m in Sources */,
+				ACE7B20078E39F68A2ECE8ACE380FA1F /* SqfliteDarwinDatabase.m in Sources */,
+				989AFF523F6FE8B69BF75149D9A0ADEA /* SqfliteDarwinDatabaseAdditions.m in Sources */,
+				A7816A50A4A9E2CB196E286B95C61749 /* SqfliteDarwinDatabaseQueue.m in Sources */,
+				818D6CD78F309DC8DE7AD3E7CF891A07 /* SqfliteDarwinResultSet.m in Sources */,
+				E6A373D39AC84BD01079719FC2B3D3FD /* SqfliteDatabase.m in Sources */,
+				C52D1E96D89C61BADB0E8007883C9F0B /* SqfliteOperation.m in Sources */,
+				C9FD035D7F22753216304ABAE6918F44 /* SqflitePlugin.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B6B253B816021EF9A845B0FDF97A9320 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C52122A25145F24D8B9BC5B8B91A6846 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		7026799B965C835257B175379CD86905 /* PBXTargetDependency */ = {
+		3AD9AD2EF16BF35467EE53FE04A81636 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "shared_preferences_foundation-shared_preferences_foundation_privacy";
+			target = B6AF8B7CEAF6321719ABBC7E770624DA /* shared_preferences_foundation-shared_preferences_foundation_privacy */;
+			targetProxy = 4867F13E20386572BCBBA248F7E02CCF /* PBXContainerItemProxy */;
+		};
+		4735B65734408CDD634ABDF09A8FF766 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = sqflite_darwin;
+			target = 6178324C15B5DCE31C127429F0C8EE8F /* sqflite_darwin */;
+			targetProxy = 7B80884AE84F040420018D338C40A2B6 /* PBXContainerItemProxy */;
+		};
+		6F616CDEAEB889F86747754F52654101 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = Flutter;
 			target = 1EFDDC32A34D56D411E640A81DCD9E73 /* Flutter */;
-			targetProxy = B21294FB36C03BA6CA2D8829E93F8AD8 /* PBXContainerItemProxy */;
+			targetProxy = A7AE5017947CDDAF36A75455135FB232 /* PBXContainerItemProxy */;
+		};
+		727F48B68D5B15CD22C5EF4D114E360B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "sqflite_darwin-sqflite_darwin_privacy";
+			target = 9F5CAB8B25787EBAAFCC237AEDC74E2D /* sqflite_darwin-sqflite_darwin_privacy */;
+			targetProxy = 2C1977B8A1E6320FC1712618A6575D08 /* PBXContainerItemProxy */;
+		};
+		93CD58DBDE7C4FC9B7881CAE560DBBE9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = shared_preferences_foundation;
+			target = AB5EE685B22D01885ADD930538E8DD3C /* shared_preferences_foundation */;
+			targetProxy = 05118FE176F1EB1D33EC7671234FAD03 /* PBXContainerItemProxy */;
+		};
+		9A23FB9FA4F9B52A34E2062C546CBCAB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Flutter;
+			target = 1EFDDC32A34D56D411E640A81DCD9E73 /* Flutter */;
+			targetProxy = 693F0389767715A582C4BF9E951BD6CF /* PBXContainerItemProxy */;
+		};
+		E6301EC295552937E8B94346B357D6D7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Flutter;
+			target = 1EFDDC32A34D56D411E640A81DCD9E73 /* Flutter */;
+			targetProxy = E27176086BF4DA6E7FC7A72B2BD5AECC /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
+		411FB1999353363840EF52122B7198DB /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3765A78EFBF74C789F34434A8E359029 /* sqflite_darwin.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_IDENTITY = "-";
+				CODE_SIGNING_REQUIRED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sqflite_darwin";
+				EXPANDED_CODE_SIGN_IDENTITY = "-";
+				IBSC_MODULE = sqflite_darwin;
+				INFOPLIST_FILE = "Target Support Files/sqflite_darwin/ResourceBundle-sqflite_darwin_privacy-sqflite_darwin-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				PRODUCT_NAME = sqflite_darwin_privacy;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Release;
+		};
+		48ECC22B468DF2242355AFB0870E3CC1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 56571E9A53694BDCCA1AA31DA41875FF /* shared_preferences_foundation.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_IDENTITY = "-";
+				CODE_SIGNING_REQUIRED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/shared_preferences_foundation";
+				EXPANDED_CODE_SIGN_IDENTITY = "-";
+				IBSC_MODULE = shared_preferences_foundation;
+				INFOPLIST_FILE = "Target Support Files/shared_preferences_foundation/ResourceBundle-shared_preferences_foundation_privacy-shared_preferences_foundation-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_NAME = shared_preferences_foundation_privacy;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Release;
+		};
+		4FDE3E75B3B3D9309110F553DD652265 /* Profile */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3765A78EFBF74C789F34434A8E359029 /* sqflite_darwin.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_IDENTITY = "-";
+				CODE_SIGNING_REQUIRED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sqflite_darwin";
+				EXPANDED_CODE_SIGN_IDENTITY = "-";
+				IBSC_MODULE = sqflite_darwin;
+				INFOPLIST_FILE = "Target Support Files/sqflite_darwin/ResourceBundle-sqflite_darwin_privacy-sqflite_darwin-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				PRODUCT_NAME = sqflite_darwin_privacy;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Profile;
+		};
 		503C1EFFF98ABB8F379FAECB16E0AEE5 /* Profile */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -318,7 +1450,7 @@
 		};
 		66AB2934750D40AD8076557987F1C242 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = F762AA43267365DD2D913D240404E574 /* Flutter.debug.xcconfig */;
+			baseConfigurationReference = 43B100BBB462F1A47CC64EC98BD56B24 /* Flutter.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -335,9 +1467,30 @@
 			};
 			name = Debug;
 		};
-		88B54B25CE8F3F1F4753821B52764086 /* Release */ = {
+		6FCE4247E7D03FFD7C2452C132C286D6 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = C0393A06FA0C7CABE3481ED579BAA46F /* Pods-Runner.release.xcconfig */;
+			baseConfigurationReference = E24B71779CB1BC0B7534E9FF6D817842 /* sqflite_darwin.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_IDENTITY = "-";
+				CODE_SIGNING_REQUIRED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/sqflite_darwin";
+				EXPANDED_CODE_SIGN_IDENTITY = "-";
+				IBSC_MODULE = sqflite_darwin;
+				INFOPLIST_FILE = "Target Support Files/sqflite_darwin/ResourceBundle-sqflite_darwin_privacy-sqflite_darwin-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				ONLY_ACTIVE_ARCH = NO;
+				PRODUCT_NAME = sqflite_darwin_privacy;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Debug;
+		};
+		78EE154F54B9F26E0F943F13BA73CF4E /* Profile */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 9F79F8269DC34AC56BB3D1D9652C0D86 /* Pods-Runner.profile.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
 				CLANG_ENABLE_OBJC_WEAK = NO;
@@ -390,7 +1543,7 @@
 				VERSIONING_SYSTEM = "apple-generic";
 				VERSION_INFO_PREFIX = "";
 			};
-			name = Release;
+			name = Profile;
 		};
 		8DE5143C03248BB6CD542DE3963D6F3A /* Debug */ = {
 			isa = XCBuildConfiguration;
@@ -458,6 +1611,187 @@
 			};
 			name = Debug;
 		};
+		90BD7EAF4CB344916B6BD5E67CAB8A6F /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 56571E9A53694BDCCA1AA31DA41875FF /* shared_preferences_foundation.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_BITCODE = NO;
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				"EXCLUDED_ARCHS[sdk=iphoneos*]" = "$(inherited) armv7";
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "$(inherited) i386";
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphoneos*]" = (
+					"\"/opt/homebrew/share/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64\"",
+					"$(inherited)",
+				);
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphonesimulator*]" = (
+					"\"/opt/homebrew/share/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64_x86_64-simulator\"",
+					"$(inherited)",
+				);
+				GCC_PREFIX_HEADER = "Target Support Files/shared_preferences_foundation/shared_preferences_foundation-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/shared_preferences_foundation/shared_preferences_foundation-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MODULEMAP_FILE = "Target Support Files/shared_preferences_foundation/shared_preferences_foundation.modulemap";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-framework",
+					Flutter,
+				);
+				PRODUCT_MODULE_NAME = shared_preferences_foundation;
+				PRODUCT_NAME = shared_preferences_foundation;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				"VALID_ARCHS[sdk=iphonesimulator*]" = "$(ARCHS_STANDARD)";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		94D2614AE5E7DC869F6EFDD7DAEF39A7 /* Profile */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 56571E9A53694BDCCA1AA31DA41875FF /* shared_preferences_foundation.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_BITCODE = NO;
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				"EXCLUDED_ARCHS[sdk=iphoneos*]" = "$(inherited) armv7";
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "$(inherited) i386";
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphoneos*]" = (
+					"\"/opt/homebrew/share/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64\"",
+					"$(inherited)",
+				);
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphonesimulator*]" = (
+					"\"/opt/homebrew/share/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64_x86_64-simulator\"",
+					"$(inherited)",
+				);
+				GCC_PREFIX_HEADER = "Target Support Files/shared_preferences_foundation/shared_preferences_foundation-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/shared_preferences_foundation/shared_preferences_foundation-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MODULEMAP_FILE = "Target Support Files/shared_preferences_foundation/shared_preferences_foundation.modulemap";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-framework",
+					Flutter,
+				);
+				PRODUCT_MODULE_NAME = shared_preferences_foundation;
+				PRODUCT_NAME = shared_preferences_foundation;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				"VALID_ARCHS[sdk=iphonesimulator*]" = "$(ARCHS_STANDARD)";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Profile;
+		};
+		98700F49EF6BB5FED287C5A443923199 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E24B71779CB1BC0B7534E9FF6D817842 /* sqflite_darwin.debug.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_BITCODE = NO;
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				"EXCLUDED_ARCHS[sdk=iphoneos*]" = "$(inherited) armv7";
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "$(inherited) i386";
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphoneos*]" = (
+					"\"/opt/homebrew/share/flutter/bin/cache/artifacts/engine/ios/Flutter.xcframework/ios-arm64\"",
+					"$(inherited)",
+				);
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphonesimulator*]" = (
+					"\"/opt/homebrew/share/flutter/bin/cache/artifacts/engine/ios/Flutter.xcframework/ios-arm64_x86_64-simulator\"",
+					"$(inherited)",
+				);
+				GCC_PREFIX_HEADER = "Target Support Files/sqflite_darwin/sqflite_darwin-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/sqflite_darwin/sqflite_darwin-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/sqflite_darwin/sqflite_darwin.modulemap";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-framework",
+					Flutter,
+				);
+				PRODUCT_MODULE_NAME = sqflite_darwin;
+				PRODUCT_NAME = sqflite_darwin;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				"VALID_ARCHS[sdk=iphonesimulator*]" = "$(ARCHS_STANDARD)";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		99EED20679D3F00E5672610892CF9185 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3EA9FF962D03F7C3C4F80224FAECE4C9 /* shared_preferences_foundation.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_IDENTITY = "-";
+				CODE_SIGNING_REQUIRED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/shared_preferences_foundation";
+				EXPANDED_CODE_SIGN_IDENTITY = "-";
+				IBSC_MODULE = shared_preferences_foundation;
+				INFOPLIST_FILE = "Target Support Files/shared_preferences_foundation/ResourceBundle-shared_preferences_foundation_privacy-shared_preferences_foundation-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				ONLY_ACTIVE_ARCH = NO;
+				PRODUCT_NAME = shared_preferences_foundation_privacy;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Debug;
+		};
 		9E406C6AAF85E580207CD97B0044DEAB /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -520,9 +1854,117 @@
 			};
 			name = Release;
 		};
-		AFC2176426E14D7BB3C23226C9C1BF52 /* Profile */ = {
+		A8013ACCC7D77B433C87FCBEC40694B0 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = A3CCEBA0155A26DB398224C33EBA9FEB /* Pods-Runner.profile.xcconfig */;
+			baseConfigurationReference = 3765A78EFBF74C789F34434A8E359029 /* sqflite_darwin.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_BITCODE = NO;
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				"EXCLUDED_ARCHS[sdk=iphoneos*]" = "$(inherited) armv7";
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "$(inherited) i386";
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphoneos*]" = (
+					"\"/opt/homebrew/share/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64\"",
+					"$(inherited)",
+				);
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphonesimulator*]" = (
+					"\"/opt/homebrew/share/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64_x86_64-simulator\"",
+					"$(inherited)",
+				);
+				GCC_PREFIX_HEADER = "Target Support Files/sqflite_darwin/sqflite_darwin-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/sqflite_darwin/sqflite_darwin-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/sqflite_darwin/sqflite_darwin.modulemap";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-framework",
+					Flutter,
+				);
+				PRODUCT_MODULE_NAME = sqflite_darwin;
+				PRODUCT_NAME = sqflite_darwin;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				"VALID_ARCHS[sdk=iphonesimulator*]" = "$(ARCHS_STANDARD)";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		AC2AFE4ECC412EFF19BAA38CDCEB496F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3EA9FF962D03F7C3C4F80224FAECE4C9 /* shared_preferences_foundation.debug.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_BITCODE = NO;
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				"EXCLUDED_ARCHS[sdk=iphoneos*]" = "$(inherited) armv7";
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "$(inherited) i386";
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphoneos*]" = (
+					"\"/opt/homebrew/share/flutter/bin/cache/artifacts/engine/ios/Flutter.xcframework/ios-arm64\"",
+					"$(inherited)",
+				);
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphonesimulator*]" = (
+					"\"/opt/homebrew/share/flutter/bin/cache/artifacts/engine/ios/Flutter.xcframework/ios-arm64_x86_64-simulator\"",
+					"$(inherited)",
+				);
+				GCC_PREFIX_HEADER = "Target Support Files/shared_preferences_foundation/shared_preferences_foundation-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/shared_preferences_foundation/shared_preferences_foundation-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MODULEMAP_FILE = "Target Support Files/shared_preferences_foundation/shared_preferences_foundation.modulemap";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-framework",
+					Flutter,
+				);
+				PRODUCT_MODULE_NAME = shared_preferences_foundation;
+				PRODUCT_NAME = shared_preferences_foundation;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				"VALID_ARCHS[sdk=iphonesimulator*]" = "$(ARCHS_STANDARD)";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		B136AAAEF39A2210D769627E6124550B /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D2FA70CA298C392CB8332ADEEDD1CE85 /* Pods-Runner.release.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
 				CLANG_ENABLE_OBJC_WEAK = NO;
@@ -575,11 +2017,11 @@
 				VERSIONING_SYSTEM = "apple-generic";
 				VERSION_INFO_PREFIX = "";
 			};
-			name = Profile;
+			name = Release;
 		};
-		B27D8A28B62F3391C16F956954271669 /* Debug */ = {
+		B2385C14328FFDF26E2C6F20FAD35B36 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 86B50C99805953986BB6860117E08399 /* Pods-Runner.debug.xcconfig */;
+			baseConfigurationReference = CDAECCF4B5E08124ED410F09FD5A5DF9 /* Pods-Runner.debug.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
 				CLANG_ENABLE_OBJC_WEAK = NO;
@@ -636,7 +2078,7 @@
 		};
 		B90F9ECA1CF6F4B009B3F630F29E5FEC /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 501F19D297B47561CA84FCAB006DCE94 /* Flutter.release.xcconfig */;
+			baseConfigurationReference = 30D53F9A8320052A227F5A49969E998E /* Flutter.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -655,7 +2097,7 @@
 		};
 		ECADC3DA3CA35C50136F729EA9ECE827 /* Profile */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 501F19D297B47561CA84FCAB006DCE94 /* Flutter.release.xcconfig */;
+			baseConfigurationReference = 30D53F9A8320052A227F5A49969E998E /* Flutter.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -672,6 +2114,84 @@
 			};
 			name = Profile;
 		};
+		ED77C37B96167F9E225F7E8FD5A2FEAE /* Profile */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 56571E9A53694BDCCA1AA31DA41875FF /* shared_preferences_foundation.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_IDENTITY = "-";
+				CODE_SIGNING_REQUIRED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/shared_preferences_foundation";
+				EXPANDED_CODE_SIGN_IDENTITY = "-";
+				IBSC_MODULE = shared_preferences_foundation;
+				INFOPLIST_FILE = "Target Support Files/shared_preferences_foundation/ResourceBundle-shared_preferences_foundation_privacy-shared_preferences_foundation-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_NAME = shared_preferences_foundation_privacy;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Profile;
+		};
+		F20C9EB39AC6CF00828BDCC10294E6A8 /* Profile */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3765A78EFBF74C789F34434A8E359029 /* sqflite_darwin.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_BITCODE = NO;
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				"EXCLUDED_ARCHS[sdk=iphoneos*]" = "$(inherited) armv7";
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "$(inherited) i386";
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphoneos*]" = (
+					"\"/opt/homebrew/share/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64\"",
+					"$(inherited)",
+				);
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphonesimulator*]" = (
+					"\"/opt/homebrew/share/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64_x86_64-simulator\"",
+					"$(inherited)",
+				);
+				GCC_PREFIX_HEADER = "Target Support Files/sqflite_darwin/sqflite_darwin-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/sqflite_darwin/sqflite_darwin-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/sqflite_darwin/sqflite_darwin.modulemap";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-framework",
+					Flutter,
+				);
+				PRODUCT_MODULE_NAME = sqflite_darwin;
+				PRODUCT_NAME = sqflite_darwin;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				"VALID_ARCHS[sdk=iphonesimulator*]" = "$(ARCHS_STANDARD)";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Profile;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -681,6 +2201,36 @@
 				8DE5143C03248BB6CD542DE3963D6F3A /* Debug */,
 				503C1EFFF98ABB8F379FAECB16E0AEE5 /* Profile */,
 				9E406C6AAF85E580207CD97B0044DEAB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		51E44378D0EE45FC26653A27A9669C35 /* Build configuration list for PBXNativeTarget "shared_preferences_foundation" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AC2AFE4ECC412EFF19BAA38CDCEB496F /* Debug */,
+				94D2614AE5E7DC869F6EFDD7DAEF39A7 /* Profile */,
+				90BD7EAF4CB344916B6BD5E67CAB8A6F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		669E2E789A6521C90D31744E67578A45 /* Build configuration list for PBXNativeTarget "shared_preferences_foundation-shared_preferences_foundation_privacy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				99EED20679D3F00E5672610892CF9185 /* Debug */,
+				ED77C37B96167F9E225F7E8FD5A2FEAE /* Profile */,
+				48ECC22B468DF2242355AFB0870E3CC1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		84AAE47AFE07B5E560E9FE58ABDEEEDA /* Build configuration list for PBXNativeTarget "sqflite_darwin" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				98700F49EF6BB5FED287C5A443923199 /* Debug */,
+				F20C9EB39AC6CF00828BDCC10294E6A8 /* Profile */,
+				A8013ACCC7D77B433C87FCBEC40694B0 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
@@ -695,12 +2245,22 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		F37D0FDE13EBA9EA4C8CA79D8E6A3FE8 /* Build configuration list for PBXNativeTarget "Pods-Runner" */ = {
+		994F72551D50819F6C5073FF76000BDC /* Build configuration list for PBXNativeTarget "Pods-Runner" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				B27D8A28B62F3391C16F956954271669 /* Debug */,
-				AFC2176426E14D7BB3C23226C9C1BF52 /* Profile */,
-				88B54B25CE8F3F1F4753821B52764086 /* Release */,
+				B2385C14328FFDF26E2C6F20FAD35B36 /* Debug */,
+				78EE154F54B9F26E0F943F13BA73CF4E /* Profile */,
+				B136AAAEF39A2210D769627E6124550B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D4640AD9E84B9756AD76EA04C840C021 /* Build configuration list for PBXNativeTarget "sqflite_darwin-sqflite_darwin_privacy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6FCE4247E7D03FFD7C2452C132C286D6 /* Debug */,
+				4FDE3E75B3B3D9309110F553DD652265 /* Profile */,
+				411FB1999353363840EF52122B7198DB /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
